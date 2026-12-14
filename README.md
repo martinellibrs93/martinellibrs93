@@ -1,12 +1,12 @@
 # André Martinelli
 
-**Self-taught developer · AI-assisted engineering · Dublin, Ireland**
+**I build web apps with AI coding tools (vibe coding) · Dublin, Ireland**
 
-I build and ship web apps end to end, using AI coding tools as part of my daily workflow. Before software, I spent 13 years in specialty coffee, including a Brazilian Latte Art Championship title.
+I don't come from a computer science background and I don't write code on my own. I turn ideas into working apps by guiding AI coding tools, testing everything by hand and iterating until it works. Before this, I spent over a decade in specialty coffee, including a Brazilian Latte Art Championship title.
 
 Main project: **Nest Reef**, an app for reef aquarium keepers, currently in beta.
 
-My code lives in private repositories. I am happy to walk through it in an interview.
+My projects are in private repositories. I am happy to demo the apps in an interview.
 
 **Open to remote roles.**
 
