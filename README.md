@@ -1,16 +1,14 @@
-## Hi there 👋
+# André Martinelli
 
-<!--
-**martinellibrs93/martinellibrs93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Self-taught developer · AI-assisted engineering · Dublin, Ireland**
 
-Here are some ideas to get you started:
+I build and ship web apps end to end, using AI coding tools as part of my daily workflow. Before software, I spent 13 years in specialty coffee, including a Brazilian Latte Art Championship title.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Main project: **Nest Reef**, an app for reef aquarium keepers, currently in beta.
+
+My code lives in private repositories. I am happy to walk through it in an interview.
+
+**Open to remote roles.**
+
+Portfolio: https://andre.waypointmedia.org  
+LinkedIn: https://www.linkedin.com/in/andre-martinelli-dev/
